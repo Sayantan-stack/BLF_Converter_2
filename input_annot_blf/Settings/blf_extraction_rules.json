@@ -1,0 +1,28 @@
+{
+  "specifications": [
+    {
+      "DBC_Path": "D:\\input_annot_blf\\Settings\\DBC",
+      "Key_Message_ID": "1A4",
+      "Template_Path": "None",
+      "Jump_Time": 0,
+      "Jump_Frame": 1,
+      "Max_Sync_ID": 0,
+      "Max_Lines": -1,
+      "Filter_Column": ""
+    }
+  ],
+    "Message_Rules": [
+      {
+        "DBC_Name (.dbc)": [ "30AA_FHEV_PADAS_F_ALL_03.01", "30AA_FHEV_PADAS_F_ALL_03.01", "30AA_FHEV_PADAS_F_ALL_03.01", "30AA_FHEV_PADAS_F_ALL_03.01", "30AA_FHEV_PADAS_F_ALL_03.01", "30AA_FHEV_PADAS_F_ALL_03.01", "30AA_FHEV_PADAS_F_ALL_03.01" ],
+        "MessageName": [ "VSA_1A4", "TM_158", "ENG_17C", "METER_326", "METER_326", "EPS_14A", "EPS_14A" ],
+        "MessageID (Hexadecimal)": [ "1A4", "158", "17c", "326", "326", "14A", "14A" ],
+        "SignalName": [ "VSA_ABS_CTRL", "EAT_TRANS_SPEED", "ENG_SW_STATUS_BRAKE_NC", "METER_TURN_SIGNAL_L_TURN", "METER_TURN_SIGNAL_R_TURN", "EPS_STR_ANGLE", "EPS_STR_CAL" ],
+        "Template_Name": ["", "", "", "", "", "", ""],
+        "Col_Name": [ "VSA_ABS_CTRL", "EAT_TRANS_SPEED", "ENG_SW_STATUS_BRAKE_NC", "METER_TURN_SIGNAL_L_TURN", "METER_TURN_SIGNAL_R_TURN", "EPS_STR_ANGLE", "EPS_STR_CAL" ],
+        "Output_Type": [0, 0, 0, 0, 0, 0, 0],
+        "OutputCSVName": [ "test.csv", "test.csv", "test.csv", "test.csv", "test.csv", "test.csv", "test.csv" ]
+      }
+    ],
+    "Brake":"ENG_SW_STATUS_BRAKE_NC"
+
+  }
